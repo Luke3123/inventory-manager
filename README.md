@@ -26,7 +26,7 @@ cmake --build build --config Release
 Windows: `.\build\Release\inventory.exe`
 Linux: `./build/inventory`
 
-I only tested it on Windows.
+Tested only on Windows.
 
 ## Tests
 
