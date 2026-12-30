@@ -1,0 +1,71 @@
+#pragma once
+#include <map>
+#include <string>
+
+using Texts = std::map<std::string, std::string>;
+
+const Texts EN = {
+    {"title", "Inventory - by Lucas Freitas da Cruz"},
+    {"menu", "1 list   2 search   3 low stock   4 add   5 edit   6 remove\n"
+             "7 stock in   8 stock out   9 report   l português   0 exit"},
+    {"option", "Option"},
+    {"id", "Id"},
+    {"name", "Name"},
+    {"category", "Category"},
+    {"price", "Price"},
+    {"quantity", "Stock"},
+    {"minimum", "Minimum"},
+    {"amount", "How many"},
+    {"text", "Name or category"},
+    {"keep", "Press Enter to keep the current value."},
+    {"sure", "Type y to remove"},
+    {"yes", "y"},
+    {"saved", "Saved."},
+    {"cancelled", "Nothing changed."},
+    {"none", "No products found."},
+    {"low", "LOW"},
+    {"count", "Products: "},
+    {"lowCount", "Low stock: "},
+    {"total", "Total value: "},
+    {"error", "Error: "},
+    {"invalidOption", "this option does not exist"},
+    {"emptyField", "name and category are required"},
+    {"tab", "the text has an invalid character"},
+    {"number", "type a valid number, 0 to 1000000"},
+    {"notFound", "there is no product with this id"},
+    {"noStock", "there is not enough stock"},
+    {"file", "could not read or save products.txt"},
+};
+
+const Texts PT = {
+    {"title", "Estoque - por Lucas Freitas da Cruz"},
+    {"menu", "1 listar   2 buscar   3 estoque baixo   4 cadastrar   5 editar   6 remover\n"
+             "7 entrada   8 saída   9 relatório   l english   0 sair"},
+    {"option", "Opção"},
+    {"id", "Id"},
+    {"name", "Nome"},
+    {"category", "Categoria"},
+    {"price", "Preço"},
+    {"quantity", "Estoque"},
+    {"minimum", "Mínimo"},
+    {"amount", "Quantos"},
+    {"text", "Nome ou categoria"},
+    {"keep", "Aperte Enter para manter o valor atual."},
+    {"sure", "Digite s para remover"},
+    {"yes", "s"},
+    {"saved", "Salvo."},
+    {"cancelled", "Nada mudou."},
+    {"none", "Nenhum produto encontrado."},
+    {"low", "BAIXO"},
+    {"count", "Produtos: "},
+    {"lowCount", "Estoque baixo: "},
+    {"total", "Valor total: "},
+    {"error", "Erro: "},
+    {"invalidOption", "essa opção não existe"},
+    {"emptyField", "nome e categoria são obrigatórios"},
+    {"tab", "o texto tem um caractere inválido"},
+    {"number", "digite um número válido, de 0 a 1000000"},
+    {"notFound", "não existe produto com esse id"},
+    {"noStock", "não há estoque suficiente"},
+    {"file", "não foi possível ler ou salvar o products.txt"},
+};
