@@ -17,7 +17,7 @@ The products are saved in `products.txt`, in the folder where you run it. It wor
 You need CMake and a C++ compiler (on Windows, Visual Studio with C++).
 
 ```
-git clone https://github.com/Luke3123/inventory-manager.git
+git clone https://github.com/lukasscruzz/inventory-manager.git
 cd inventory-manager
 cmake -B build
 cmake --build build --config Release

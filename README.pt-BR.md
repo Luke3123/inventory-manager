@@ -17,7 +17,7 @@ Os produtos ficam no `products.txt`, na pasta onde você roda o programa. Funcio
 Precisa do CMake e de um compilador C++ (no Windows, o Visual Studio com C++).
 
 ```
-git clone https://github.com/Luke3123/inventory-manager.git
+git clone https://github.com/lukasscruzz/inventory-manager.git
 cd inventory-manager
 cmake -B build
 cmake --build build --config Release
